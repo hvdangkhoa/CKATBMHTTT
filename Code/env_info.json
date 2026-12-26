@@ -1,0 +1,28 @@
+{
+  "captured_at_utc": "2026-12-26T08:51:27.596465+00:00",
+  "seed": 42,
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "hardware": {
+    "cpu_name": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "logical_cores": 12,
+    "total_ram_bytes": 12649881600,
+    "physical_cores": 8,
+    "max_clock_mhz": 2400,
+    "total_ram_gb": 11.78
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "cryptography": "50.0.2",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "httpx": "0.28.1",
+    "pytest": "9.1.1",
+    "joblib": "1.6.0"
+  }
+}

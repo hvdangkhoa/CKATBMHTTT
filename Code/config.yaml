@@ -1,0 +1,67 @@
+# Cấu hình thực nghiệm đề tài DT083 (tái lập Casino et al., 2025 - tyaf009)
+seed: 42
+
+segment_sizes_kb:
+  - 64
+  - 128
+  - 256
+  - 512
+  - 1024
+
+file_types:
+  - bin
+  - img
+  - mp3
+  - pdf
+  - txt
+  - video
+
+# Số tệp gốc độc lập cho mỗi loại (>= 10 để hỗ trợ 10-fold GroupKFold theo tệp gốc)
+files_per_type: 12
+
+# Bảng 1 của bài báo: 6 phương pháp mã hóa (lớp 1 = encrypted)
+encryption_methods:
+  - aes128
+  - aes192
+  - aes256
+  - camellia128
+  - camellia192
+  - camellia256
+
+# Bảng 1 của bài báo gốc có thêm RAR; trên máy chưa có công cụ tạo RAR mã nguồn mở hợp lệ
+# nên thay thế/bỏ RAR theo sự đồng ý của người dùng, giữ lại 3 định dạng chuẩn Python.
+compression_methods:
+  - zip
+  - bzip2
+  - gzip
+
+compression_note: "RAR được bỏ/thay thế do không có công cụ tạo RAR mã nguồn mở hợp lệ trên máy (đã được người dùng xác nhận)."
+
+# Số đoạn tối đa mỗi lớp (compressed / encrypted) cho mỗi tệp gốc ở từng kích thước đoạn.
+# Với 12 tệp gốc * 6 loại * 2 lớp, mức tối đa:
+#   64 KB:  <= 5760 đoạn
+#   128 KB: <= 3456 đoạn
+#   256 KB: <= 1728 đoạn
+#   512 KB: <= 1152 đoạn
+#   1024 KB: <= 864 đoạn
+max_segments_per_class_per_source:
+  64: 40
+  128: 24
+  256: 12
+  512: 8
+  1024: 6
+
+# Ngưỡng kích thước tối thiểu sau khi nén BZIP2 để mỗi tệp gốc có ít nhất 1 đoạn 1024 KB
+min_bzip2_bytes: 1205862  # ~1.15 MiB
+
+paths:
+  raw_dir: Code/sandbox/raw
+  variants_dir: Code/sandbox/variants
+  segments_dir: Code/sandbox/segments
+  raw_manifest: Code/sandbox/raw_sources.csv
+  manifest: Code/data/manifest.csv
+  compression_stats: Code/data/compression_stats.csv
+  dedup_stats: Code/data/dedup_stats.json
+  quality_summary: Code/data/data_quality_summary.json
+  eda_dir: results/eda
+  eda_doc: docs/eda_du_lieu.md

@@ -1,0 +1,59 @@
+{
+  "completed_at_utc": "2026-12-26T10:19:22.944383+00:00",
+  "wall_time_s": 1053.23,
+  "seed": 42,
+  "n_splits": 10,
+  "n_repeats": 3,
+  "features_paper9": [
+    "Entropy",
+    "Chi_score",
+    "Monobit",
+    "Jarque-Bera",
+    "Shapiro-Wilk",
+    "Block_freq",
+    "Freq_average",
+    "Cumu_sum",
+    "Overlapping_template"
+  ],
+  "features_all13": [
+    "Entropy",
+    "Chi_score",
+    "Jarque-Bera",
+    "Shapiro-Wilk",
+    "Block_freq",
+    "Freq_average",
+    "Cumu_sum",
+    "Overlapping_template",
+    "Monobit",
+    "Poker",
+    "Run",
+    "Long_run",
+    "Fips_out"
+  ],
+  "models": {
+    "RF": {
+      "n_estimators": 100,
+      "max_depth": 10
+    },
+    "XGBoost": {
+      "learning_rate": 0.01,
+      "max_depth": 4,
+      "subsample": 0.6
+    },
+    "SVC": {
+      "kernel": "rbf",
+      "scaler": "MinMaxScaler (inside fold pipeline)"
+    }
+  },
+  "rows_in_features_all": 12866,
+  "outputs": [
+    "baseline_fold_metrics.csv",
+    "baseline_summary.csv",
+    "baseline_oof_predictions.csv",
+    "ml_fold_metrics.csv",
+    "ml_summary.csv",
+    "ml_oof_predictions.csv",
+    "ablation_fold_metrics.csv",
+    "ablation_summary.csv"
+  ]
+}

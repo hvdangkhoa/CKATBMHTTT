@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-26T08:42:50.366395+00:00",
+  "seed": 42,
+  "compression_note": "RAR được bỏ/thay thế do không có công cụ tạo RAR mã nguồn mở hợp lệ trên máy (đã được người dùng xác nhận).",
+  "by_size_kb": {
+    "64": {
+      "size_bytes": 65536,
+      "max_per_class_per_source": 40,
+      "candidates_total": 55308,
+      "duplicates_removed": 0,
+      "unique_candidates": 55308,
+      "selected_total": 5760,
+      "sources_with_zero_segments": []
+    },
+    "128": {
+      "size_bytes": 131072,
+      "max_per_class_per_source": 24,
+      "candidates_total": 27491,
+      "duplicates_removed": 0,
+      "unique_candidates": 27491,
+      "selected_total": 3456,
+      "sources_with_zero_segments": []
+    },
+    "256": {
+      "size_bytes": 262144,
+      "max_per_class_per_source": 12,
+      "candidates_total": 13565,
+      "duplicates_removed": 0,
+      "unique_candidates": 13565,
+      "selected_total": 1728,
+      "sources_with_zero_segments": []
+    },
+    "512": {
+      "size_bytes": 524288,
+      "max_per_class_per_source": 8,
+      "candidates_total": 6636,
+      "duplicates_removed": 0,
+      "unique_candidates": 6636,
+      "selected_total": 1148,
+      "sources_with_zero_segments": []
+    },
+    "1024": {
+      "size_bytes": 1048576,
+      "max_per_class_per_source": 6,
+      "candidates_total": 3138,
+      "duplicates_removed": 0,
+      "unique_candidates": 3138,
+      "selected_total": 774,
+      "sources_with_zero_segments": []
+    }
+  }
+}

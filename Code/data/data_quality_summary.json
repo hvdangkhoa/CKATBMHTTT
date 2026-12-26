@@ -1,0 +1,29 @@
+{
+  "total_raw_files": 72,
+  "total_segments": 12866,
+  "null_required_cells": 0,
+  "duplicate_sha256_global": 0,
+  "duplicate_sha256_within_size": 0,
+  "balanced_every_size_and_type": true,
+  "min_source_groups_per_size_type": 12,
+  "disk_checked": 12866,
+  "disk_errors": 0,
+  "methods_present": [
+    "aes128",
+    "aes192",
+    "aes256",
+    "bzip2",
+    "camellia128",
+    "camellia192",
+    "camellia256",
+    "gzip",
+    "zip"
+  ],
+  "sizes_kb_present": [
+    64,
+    128,
+    256,
+    512,
+    1024
+  ]
+}

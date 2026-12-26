@@ -1,0 +1,36 @@
+# Python / pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+BaoCao/generator/node_modules/
+
+# Microsoft Office temp lock files
+~$*
+
+# Heavy isolated data sandbox (regenerate with Code/data_pipeline/)
+Code/sandbox/
+
+# Cloned third-party repository (has its own .git)
+Code/third_party/
+
+# Local report preview artifacts
+BaoCao/preview_pages/
+BaoCao/preview*.pdf
+
+# Tooling / skills
+skills/
+.agents/
+
+# External reference file from another student (do not publish)
+1150070017_NguyenDuongQuocHuy_11TTMT.docx
+160_De_tai_Bai_tap_lon_An_toan_Bao_mat_HTTT_2026_2027 (1).xlsx
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
